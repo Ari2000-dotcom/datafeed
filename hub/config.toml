@@ -29,7 +29,8 @@ behind_cloudflare = false
 # (default 0.8), and never more than `max_in_flight` concurrent calls.
 
 [brokers.kotak]
-enabled = true
+# Off: history comes from Nubra only.
+enabled = false
 # Measured 2026-10-24: history rejects any call < 1 s after the previous one
 # (2/s → every 2nd call 429; 1/s sequential → 40/40 OK). The SDK's 10/s default
 # does not hold for this endpoint. 1.25 s gap leaves room for network jitter.
