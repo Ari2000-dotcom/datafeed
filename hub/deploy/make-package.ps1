@@ -30,7 +30,7 @@ Copy-Item "$hub\src" "$out\hub\src" -Recurse
 Copy-Item $PSScriptRoot "$out\hub\deploy" -Recurse
 
 # The website (build it first: cd frontend; npm run build), served by Caddy from web\ on the VPS.
-# It is the new frontend; the old app in web\ is no longer what the site serves.
+# The site is Vol desk (frontend\, a Vite + React app); the older apps are no longer served.
 $dist = Join-Path $proj 'frontend\dist'
 if (Test-Path "$dist\index.html") {
     Copy-Item $dist "$out\web" -Recurse

@@ -26,3 +26,6 @@ socket_testing_deploy.zip
 *.zip
 .playwright-mcp/
 .claude/
+
+# The previous site, kept on this PC only (node_modules, local skills, old build)
+frontend-old/
